@@ -7,7 +7,7 @@ const updateProductPrice = document.querySelector('#update-price');
 const cancelUpdateBtn = document.querySelector('#cancel-update');
 
 // Defina aqui a URL base do seu servidor
-const API_URL = 'http://localhost:3000/products'; 
+const API_URL = 'http://3.86.53.80:3000/products'; 
 
 // 1. BUSCAR PRODUTOS (READ)
 async function fetchProducts() {
